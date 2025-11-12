@@ -1,0 +1,29 @@
+<h1>Cuentas</h1>
+
+<div class="buscar">
+  <input type="text" placeholder="Buscar cuenta..." [(ngModel)]="filtro" (input)="filtrar()">
+</div>
+
+<table class="tabla">
+  <thead>
+    <tr>
+      <th>Número de Cuenta</th>
+      <th>Tipo</th>
+      <th>Saldo Inicial</th>
+      <th>Cliente</th>
+      <th>Acciones</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let cuenta of cuentasFiltradas">
+      <td>{{ cuenta.numero_Cuenta }}</td>
+      <td>{{ cuenta.tipo_Cuenta }}</td>
+      <td>{{ cuenta.saldo_Inicial | currency:'USD' }}</td>
+      <td>{{ cuenta.cliente?.persona?.nombre }}</td>
+      <td>
+        <button (click)="editar(cuenta)">Editar</button>
+        <button (click)="eliminar(cuenta.id_Cuenta)">Eliminar</button>
+      </td>
+    </tr>
+  </tbody>
+</table>

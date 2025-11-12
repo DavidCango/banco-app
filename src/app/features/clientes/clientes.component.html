@@ -1,0 +1,29 @@
+<h1>Clientes</h1>
+
+<div class="buscar">
+  <input
+    type="text"
+    placeholder="Buscar cliente..."
+    [(ngModel)]="filtro"
+    (input)="filtrarClientes()" />
+</div>
+
+<table class="tabla">
+  <thead>
+    <tr>
+      <th>Nombre</th>
+      <th>Estado</th>
+      <th>Acciones</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let cliente of clientesFiltrados">
+      <td>{{ cliente.persona?.nombre }}</td>
+      <td>{{ cliente.estado }}</td>
+      <td>
+        <button (click)="editar(cliente)">Editar</button>
+        <button (click)="eliminar(cliente.id_Cliente)">Eliminar</button>
+      </td>
+    </tr>
+  </tbody>
+</table>

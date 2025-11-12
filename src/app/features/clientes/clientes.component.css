@@ -1,0 +1,48 @@
+h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.buscar {
+  margin-bottom: 15px;
+}
+
+.buscar input {
+  width: 250px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+}
+
+.tabla th,
+.tabla td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.tabla th {
+  background-color: #f2f2f2;
+  color: #333;
+}
+
+button {
+  margin-right: 6px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 4px;
+  background-color: #355c9a;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #4d6fb6;
+}

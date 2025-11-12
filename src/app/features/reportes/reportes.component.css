@@ -1,0 +1,17 @@
+.reportes {
+  padding: 1rem;
+  font-family: Arial, sans-serif;
+}
+
+button {
+  padding: 0.6rem 1rem;
+  background-color: #2a4d9c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #203a75;
+}

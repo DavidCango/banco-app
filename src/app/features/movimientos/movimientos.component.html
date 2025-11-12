@@ -1,0 +1,27 @@
+<h1>Movimientos</h1>
+
+<div class="acciones">
+  <input type="text" placeholder="Buscar..." [(ngModel)]="filtro" (input)="filtrar()">
+  <button (click)="generarPDF()">Descargar PDF</button>
+</div>
+
+<table class="tabla">
+  <thead>
+    <tr>
+      <th>Fecha</th>
+      <th>Tipo</th>
+      <th>Valor</th>
+      <th>Saldo</th>
+      <th>ID Cuenta</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let m of filtrados">
+      <td>{{ m.fecha }}</td>
+      <td>{{ m.tipo_movimiento }}</td>
+      <td>{{ m.valor | currency:'USD' }}</td>
+      <td>{{ m.saldo | currency:'USD' }}</td>
+      <td>{{ m.id_Cuenta }}</td>
+    </tr>
+  </tbody>
+</table>

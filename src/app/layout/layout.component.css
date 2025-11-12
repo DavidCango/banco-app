@@ -1,0 +1,31 @@
+.layout {
+  display: flex;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+.sidebar {
+  width: 200px;
+  background: #f9f9f9;
+  padding: 20px;
+  border-right: 1px solid #ccc;
+}
+.sidebar h2 {
+  color: #355C9A;
+  font-size: 1.5rem;
+}
+.sidebar nav a {
+  display: block;
+  padding: 8px;
+  text-decoration: none;
+  color: #333;
+  margin-bottom: 8px;
+  border-radius: 4px;
+}
+.sidebar nav a.active,
+.sidebar nav a:hover {
+  background: #e0e0e0;
+}
+.content {
+  flex: 1;
+  padding: 20px;
+}
